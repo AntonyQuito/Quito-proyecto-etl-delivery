@@ -1,0 +1,21 @@
+# Datos crudos y bases generadas
+data/*.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Sistema operativo e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
