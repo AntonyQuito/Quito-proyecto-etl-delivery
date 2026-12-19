@@ -47,13 +47,13 @@ Tras consolidar **63,469 restaurantes** y **836,350 ítems de menú** originales
 
 ### Visualizaciones principales
 
-![Top 5 ciudades](assets/01_top_cities.png)
+![Top 5 ciudades](assets/01_top_ciudades.png)
 
-![Distribución de precios](assets/02_price_distribution.png)
+![Distribución de precios](assets/02_distribucion_precios.png)
 
-![Precio promedio vs mediano](assets/03_price_mean_vs_median.png)
+![Precio promedio vs mediano](assets/03_precio_promedio_vs_mediana.png)
 
-![Puntaje según rango de precios](assets/04_rating_vs_price.png)
+![Puntaje según rango de precios](assets/04_puntaje_vs_precio.png)
 
 ## Limitaciones y calidad de datos
 
