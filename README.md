@@ -63,9 +63,9 @@ Tras consolidar **63,469 restaurantes** y **836,350 ítems de menú** originales
 ## Estructura del repositorio
 
 ```text
-food-delivery-etl-bi/
+Quito-proyecto-etl-delivery/
 ├── assets/                     # Gráficos listos para reporte y README
-├── data/                       # Colocar aquí los CSV de entrada (ignorado por Git)
+├── data/                       # Archivos CSV de entrada (restaurants y 10 particiones de menús)
 ├── notebooks/
 │   └── 01_food_delivery_bi.ipynb
 ├── sql/
@@ -81,8 +81,8 @@ food-delivery-etl-bi/
 
 1. Clona el repositorio e instala dependencias:
    ```bash
-   git clone https://github.com/[Tu-Usuario]/food-delivery-etl-bi.git
-   cd food-delivery-etl-bi
+   git clone [https://github.com/AntonyQuito/Quito-proyecto-etl-delivery.git](https://github.com/AntonyQuito/Quito-proyecto-etl-delivery.git)
+   cd Quito-proyecto-etl-delivery
    pip install -r requirements.txt
    ```
 2. Coloca `restaurants.csv` y `restaurant_menus_parte_1..10.csv` dentro de la carpeta `data/`.
